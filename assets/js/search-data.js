@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-from-spliceai-to-spliceai2-the-technical-toolbox-of-modern-sequence-to-splicing-models",
+        },{id: "post-alphagenome-2-and-cellgemma-two-ways-to-put-cellular-context-into-a-model",
+        
+          title: "AlphaGenome 2 and CellGemma: two ways to put cellular context into a model...",
+        
+        description: "A machine learning view of AlphaGenome 2 (a DNA sequence model conditioned on cell state) and CellGemma (a Gemma 4 language model that predicts cellular responses to perturbations), focusing on conditioning, cell representations, residual prediction, training pipelines and evaluation.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/alphagenome2-cellgemma/";
+          
+        },
+      },{id: "post-from-spliceai-to-spliceai2-the-technical-toolbox-of-modern-sequence-to-splicing-models",
         
           title: "From SpliceAI to SpliceAI2: the technical toolbox of modern sequence-to-splicing models",
         
