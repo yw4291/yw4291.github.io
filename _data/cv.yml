@@ -154,4 +154,4 @@ cv:
       - name: Laboratory Automation
         level: Advanced
         icon: fa-solid fa-robot
-        keywords: "Opentrons protocol development with the Python API, automated liquid handling, custom labware and deck configuration, reproducible execution of high-throughput experimental workflows"
+        keywords: "Opentrons protocol development with the Python API, automated liquid handling, custom labware and deck configuration, reproducible execution of experimental workflows"
